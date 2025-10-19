@@ -13,23 +13,27 @@ class TestPage : Pager(){
     override fun body(): ViewBuilder {
         val ctx=this;
         return {
-            View {
+//            View {
                 attr{
                     allCenter();
                 }
                 Text {
                     attr {
                         text("TEST")
+
                     }
                     event{
                         click { clickParams ->
 //                            val platformDate = platformDate()
 //                            val currentTime = platformDate.getCurrentDateTime()
+                            val pl=platformDate();
+                            print(pl)
+                            print("scott")
 
                         }
                     }
                 }
-            }
+//            }
         }
     }
 }

@@ -1,3 +1,1 @@
-expect class platformDate {
-    fun getCurrentDateTime(): String
-}
+expect fun platformDate(): String
